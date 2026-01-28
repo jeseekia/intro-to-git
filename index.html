@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Git</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Introduction to Git</h1>
+        <p class="subtitle">Version Control Made Simple</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>What is Git?</h2>
+            <p>Git is a distributed version control system that helps you track changes in your code over time. It allows multiple developers to work on the same project simultaneously without conflicts.</p>
+        </section>
+
+        <section class="why-git">
+            <h2>Why Use Git?</h2>
+            <ul>
+                <li><strong>Track Changes:</strong> See who made what changes and when</li>
+                <li><strong>Collaborate:</strong> Work with teams efficiently</li>
+                <li><strong>Backup:</strong> Never lose your work</li>
+                <li><strong>Experiment:</strong> Try new features without breaking your code</li>
+                <li><strong>Revert:</strong> Go back to previous versions easily</li>
+            </ul>
+        </section>
+
+        <section class="basics">
+            <h2>Git Basics</h2>
+            
+            <div class="concept">
+                <h3>Repository (Repo)</h3>
+                <p>A repository is a storage space where your project lives. It can be local (on your computer) or remote (on a platform like GitHub).</p>
+            </div>
+
+            <div class="concept">
+                <h3>Commit</h3>
+                <p>A commit is a snapshot of your code at a specific point in time. Think of it as a save point in a video game.</p>
+            </div>
+
+            <div class="concept">
+                <h3>Branch</h3>
+                <p>A branch is a separate line of development. You can create branches to work on new features without affecting the main codebase.</p>
+            </div>
+
+            <div class="concept">
+                <h3>Merge</h3>
+                <p>Merging combines changes from different branches into one.</p>
+            </div>
+        </section>
+
+        <section class="commands">
+            <h2>Essential Git Commands</h2>
+            
+            <div class="command-group">
+                <h3>Getting Started</h3>
+                <div class="command">
+                    <code>git init</code>
+                    <p>Initialize a new Git repository</p>
+                </div>
+                <div class="command">
+                    <code>git clone &lt;url&gt;</code>
+                    <p>Clone an existing repository from a remote source</p>
+                </div>
+            </div>
+
+            <div class="command-group">
+                <h3>Making Changes</h3>
+                <div class="command">
+                    <code>git status</code>
+                    <p>Check the status of your working directory</p>
+                </div>
+                <div class="command">
+                    <code>git add &lt;file&gt;</code>
+                    <p>Stage changes for commit</p>
+                </div>
+                <div class="command">
+                    <code>git commit -m "message"</code>
+                    <p>Commit staged changes with a message</p>
+                </div>
+            </div>
+
+            <div class="command-group">
+                <h3>Working with Remote Repositories</h3>
+                <div class="command">
+                    <code>git push</code>
+                    <p>Upload your commits to a remote repository</p>
+                </div>
+                <div class="command">
+                    <code>git pull</code>
+                    <p>Download and merge changes from a remote repository</p>
+                </div>
+            </div>
+
+            <div class="command-group">
+                <h3>Branching</h3>
+                <div class="command">
+                    <code>git branch &lt;name&gt;</code>
+                    <p>Create a new branch</p>
+                </div>
+                <div class="command">
+                    <code>git checkout &lt;branch&gt;</code>
+                    <p>Switch to a different branch</p>
+                </div>
+                <div class="command">
+                    <code>git merge &lt;branch&gt;</code>
+                    <p>Merge a branch into your current branch</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="workflow">
+            <h2>Basic Git Workflow</h2>
+            <ol class="workflow-steps">
+                <li>Make changes to your files</li>
+                <li>Stage your changes: <code>git add .</code></li>
+                <li>Commit your changes: <code>git commit -m "Descriptive message"</code></li>
+                <li>Push to remote: <code>git push</code></li>
+            </ol>
+        </section>
+
+        <section class="tips">
+            <h2>Best Practices</h2>
+            <ul>
+                <li>Commit often with clear, descriptive messages</li>
+                <li>Pull before you push to avoid conflicts</li>
+                <li>Use branches for new features</li>
+                <li>Don't commit sensitive information (passwords, API keys)</li>
+                <li>Review your changes before committing</li>
+            </ul>
+        </section>
+
+        <section class="resources">
+            <h2>Additional Resources</h2>
+            <ul>
+                <li><a href="https://git-scm.com/doc" target="_blank">Official Git Documentation</a></li>
+                <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                <li><a href="https://learngitbranching.js.org/" target="_blank">Learn Git Branching (Interactive)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Git Training. Happy Coding!</p>
+    </footer>
+</body>
+</html>
